@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "sso-checklist": {
+        "type": "http",
+        "url": "http://localhost:8080/mcp"
+      }
+    }
+  }
+}
